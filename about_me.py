@@ -1,0 +1,10 @@
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+language = input("Enter your favorite programming language: ")
+
+print()
+print("=" * 32)
+print(f"  Name     : {name}")
+print(f"  Age      : {age}")
+print(f"  Fav Lang : {language}")
+print("=" * 32)
